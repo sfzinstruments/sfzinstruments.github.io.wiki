@@ -27,7 +27,7 @@ The `title` value can be arbitrary, it's just what will be displayed
 on the browser window title, usually same as the category label.
 The `layout` and `include` remains the same as the above example.
 
-# Add a new instrument
+## Add a new instrument
 
 In order to add a SFZ instrument sample library to the site list, add the
 instrument information in the `/_data/sfz/instruments.yml` DB.
