@@ -20,7 +20,7 @@ layout: "no_title"
 {% include sfz/instruments_table.html %}
 ```
 
-The category label and directory name must be set in the [YAML database file],
+The category label and directory name must be set in the [YAML database file][1],
 see the [DB example below][3].
 
 The `title` value can be arbitrary, it's just what will be displayed
