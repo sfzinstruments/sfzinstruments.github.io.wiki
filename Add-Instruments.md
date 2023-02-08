@@ -106,5 +106,5 @@ categories:
 
 [1]: https://github.com/sfzinstruments/sfzinstruments.github.io/blob/master/_data/sfz/instruments.yml
 [2]: https://github.com/sfzinstruments/sfzinstruments.github.io/blob/master/pianos/index.md
-[3]: #the-db-entry
+[3]: #the-db-entries
 [4]: https://spdx.org/licenses/
