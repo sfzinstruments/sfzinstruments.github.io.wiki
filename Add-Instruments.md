@@ -65,6 +65,20 @@ resulting HTML page.
 To display an image it's a similar process, using a JPEG format:
 e.g.: `/assets/img/pianos/some_piano.jpg`.
 
+To display a video (Youtube or Vimeo), just type the link in the page content,
+and include the `open-embed.html` script:
+
+```yaml
+---
+title:  "DRS Kit"
+layout: "sfz/instrument"
+---
+
+https://youtu.be/kOIyvcIN48c
+
+{% include open-embed.html %}
+```
+
 ## The DB entries
 
 Both instruments and related categories are added manually in alphabetic order.
