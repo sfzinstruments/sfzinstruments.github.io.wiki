@@ -1,9 +1,8 @@
-The homepage represents a list of sampled instruments categories, where each one
-is the visual representation of a file directory containing at least a category
-index page and, optionally, one or more local sampled instruments pages.
-All pages should be written in Markdown format (file extension `.md`) and
-the basic information of all categories and instruments must be written in a
-[YAML database file][1].
+The homepage contains a list of sampled instrument categories, with a list
+of instruments in each category. Some instruments have a dedicated page, while
+others have a link to a page on the developer's site and basic information.
+All category and instrument pages are written in Markdown format (file extension `.md`).
+The category and instrument information is contained in a [YAML file][1].
 
 ## Add a new category
 
